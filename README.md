@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to my profile, I'm Mohamed</h1>
 <h3 align="center">A CS student and Tech enthusiast</h3>
 
-- 🔭 I’m currently working on [learning Backend](https://github.com/Midoutheboss/Backend-test-site)
+- 🔭 I’m currently working on [learning Backend](https://github.com/Midoutheboss/Backend-test-site) (needs updating)
 
 - 🌱 I’m currently learning **SQL, Flask, NodeJS and more backend frameworks**
 
